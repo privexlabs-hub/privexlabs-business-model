@@ -21,6 +21,7 @@ export function Navigation() {
     { name: "How We Work", href: "/how-we-work" },
     { name: "Portfolio", href: "/portfolio" },
     { name: "Resources", href: "/resources" },
+    { name: "Ownership", href: "/ownership" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
   ];
@@ -122,6 +123,7 @@ export function Footer() {
               <li><a href="/about" className="hover:text-accent transition-colors">About</a></li>
               <li><a href="/how-we-work" className="hover:text-accent transition-colors">How We Work</a></li>
               <li><a href="/resources" className="hover:text-accent transition-colors">Resources</a></li>
+              <li><a href="/ownership" className="hover:text-accent transition-colors">Digital Asset Ownership</a></li>
               <li><a href="/contact" className="hover:text-accent transition-colors">Contact</a></li>
             </ul>
           </div>
