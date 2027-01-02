@@ -47,7 +47,16 @@ Statuses: Lead → Qualified → Discovery → Estimating → Proposal → Contr
 
 Clients see progress via the client portal (milestones, approvals, documents, invoices, support tickets).
 
-## 4. Assumptions Requiring Validation
+## 5. Related SOPs
+
+| SOP | Document ID | Integration Point |
+|---|---|---|
+| SLA Framework (SLI/SLO/SLA) | DOC-OPS-018 | Service level indicators, objectives, agreements per pipeline stage |
+| SLA Matrix | DOC-OPS-019 | Metrics by project type and client tier |
+| Scope Management & Change Control | DOC-OPS-008 | Scope definition, change requests, scope freeze points |
+| Maintenance SOP | DOC-OPS-002 | Post-go-live activities, support plans |
+
+## 6. Assumptions Requiring Validation
 
 - Paid discovery fee amount to be set by leadership
 - Warranty period length (suggested 90 days post-handover) to be confirmed

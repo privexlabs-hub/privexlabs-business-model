@@ -22,6 +22,7 @@ export function Navigation() {
     { name: "Portfolio", href: "/portfolio" },
     { name: "Resources", href: "/resources" },
     { name: "Ownership", href: "/ownership" },
+    { name: "SLA Framework", href: "/ownership/sla-framework" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
   ];
