@@ -1,7 +1,7 @@
 # Team Onboarding Guide — Privex Labs
 
 **Document ID:** DOC-OPS-012  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Draft  
 **Owner:** People & Operations Lead  
 **Audience:** New team members (PMs, engineers, designers, sales, ops)
@@ -18,10 +18,10 @@ Our core principle: **the client always owns their digital assets.** We never ho
 
 ## 2. Where Everything Lives
 
-All Privex Labs documentation is in this repository at `C:\Users\Dell 5401\Downloads\privexlabs-business\`.
+All Privex Labs documentation is in this repository at `C:\\Users\\Dell 5401\\Downloads\\hary-business-model\\`.
 
 ```
-privexlabs-business/
+hary-business-model/
 ├── docs/
 │   ├── business/          # Business model, partnership, revenue, target markets
 │   ├── catalogue/         # Service catalogue A–H (8 service categories)
@@ -29,7 +29,8 @@ privexlabs-business/
 │   ├── operations/        # SOPs: delivery, maintenance, incident, backup, security,
 │   │                       handover, change management, scope management,
 │   │                       project planning, documentation standards, client lifecycle,
-│   │                       team onboarding (this doc), client onboarding guide
+│   │                       team onboarding (this doc), client archetypes, pricing clarity,
+│   │                       client firing, lead generation, SLI/SLO/SLA framework
 │   ├── ownership/         # Ownership docs: digital asset model, infrastructure access,
 │   │                       handover audience, trust, providers, audit, pricing
 │   ├── ownership/references/ # Provider setup checklist, Next.js/Tailwind pitfalls, ICANN UDRP
@@ -63,6 +64,13 @@ privexlabs-business/
 | All ownership docs | `docs/ownership/` |
 | Client-facing app pages | `app/app/` |
 | Client lifecycle playbook | `docs/operations/client-lifecycle.md` |
+| Client archetype system | `docs/operations/client-archetypes.md` |
+| Pricing clarity framework | `docs/operations/pricing-clarity-framework.md` |
+| SLI/SLO/SLA framework | `docs/operations/sli-slo-sla-framework.md` |
+| SLA matrix | `docs/operations/sla-matrix.md` |
+| Client firing policy | `docs/operations/client-firing-policy.md` |
+| Lead generation pipeline | `docs/operations/lead-generation-pipeline.md` |
+| Client tier management | `docs/operations/client-tier-management.md` |
 
 ---
 
@@ -84,6 +92,13 @@ privexlabs-business/
 | DOC-OPS-010 | `documentation-standards.md` | Naming convention, review cadence, retention | Every document you create | Everyone |
 | DOC-OPS-011 | `client-lifecycle.md` | New/existing/returning client scenarios, fees, exit | Client onboarding, renewal, exit | PM, Sales |
 | DOC-OPS-012 | `team-onboarding.md` | This doc — new hire reference | Your first week | Everyone |
+| DOC-OPS-013 | `client-archetypes.md` | Four client archetypes: Value Builder, White Glove, Elite, Signature Client | Identify client type at first contact, apply engagement model | PM, Sales |
+| DOC-OPS-014 | `pricing-clarity-framework.md` | Everything has a price; tiered pricing by archetype; audit pricing | Pricing discussions, client proposals | PM, Sales, Finance |
+| DOC-OPS-015 | `client-firing-policy.md` | When and how to fire troublesome clients; exit strategy | Problematic clients, code of conduct violations | PM, Leadership |
+| DOC-OPS-016 | `lead-generation-pipeline.md` | Constant lead flow, calendar/booking system, pipeline health | Pipeline management, lead generation | Sales, Marketing |
+| DOC-OPS-017 | `client-tier-management.md` | Tier definitions, rewards for good clients, boundaries for difficult clients | Client tier assignment, rewards | PM, Sales |
+| DOC-OPS-018 | `sli-slo-sla-framework.md` | Service Level Indicators, Objectives, Agreements; three-layer model | Define measurable commitments per project | PM, DevOps |
+| DOC-OPS-019 | `sla-matrix.md` | Metrics by project type and client tier; response vs resolution | SLA contract terms, incident response | PM, DevOps, Sales |
 
 ### Ownership Docs (`docs/ownership/`)
 
@@ -102,17 +117,83 @@ privexlabs-business/
 | DOC-OWN-011 | `asset-management-pricing.md` | Asset management fee categories | Pricing discussions |
 | DOC-OWN-012 | `client-onboarding-guide.md` | Step-by-step client onboarding | New client kickoff |
 
-### References (`docs/ownership/references/`)
+---
 
-| File | What it is | When to use it |
-|---|---|---|
-| `provider-setup-checklist.md` | Checklist for setting up AWS, Vercel, GitHub, etc. | New client infrastructure setup |
-| `nextjs-tailwind-pitfalls.md` | Known Next.js/Tailwind issues and fixes | Debugging build/deploy issues |
-| `icann-udrp-recovery.md` | Domain recovery via ICANN UDRP | Domain disputes, recovery |
+## 4. Client Archetype System — Identify and Manage Every Client Type
+
+Not every client is the same. Every client engages Privex Labs with different expectations, budgets, decision-making styles, and communication patterns. You must identify the archetype at first contact and apply the right engagement model.
+
+### The Four Client Archetypes
+
+| Archetype | Who they are | Internal name | Client-facing positioning |
+|---|---|---|---|
+| **Value Builder** | Price-motivated; wants maximum value at minimum cost; asks "which one is the cheapest?" | Value Builder | Starter & Growth plans |
+| **White Glove** | Demanding, indecisive, impatient, overly critical; nothing satisfies them | White Glove | Premium, hands-on delivery with clear boundaries |
+| **Elite** | Done the research; knows exactly how many pages, features, components; expects strategic thinking | Elite | Premium, expert delivery |
+| **Signature Client** | Buys because of emotion and status; wants personalised stuff, ease, exclusivity | Signature Client | Exclusive, premium, status-driven delivery |
+
+### How to Identify at First Contact
+
+Listen to their first three questions:
+
+- **First question about price** ("How much?", "What's the cheapest?") → **Value Builder**
+- **Challenges every price** ("Why is it so expensive?") → **White Glove**
+- **Specifies features/pages/components** ("How many pages?", "I want this logo set") → **Elite**
+- **Asks about customisation and exclusivity** → **Signature Client**
+
+### Engagement Rules by Archetype
+
+| Rule | Value Builder | White Glove | Elite | Signature Client |
+|---|---|---|---|---|
+| Deposit | Yes (standard %) | Yes (higher %) | Yes (standard %) | Yes (premium %) |
+| Revisions | 1 round | 1 round, then paid | 2 rounds | Unlimited within scope |
+| Meetings | Scheduled only | Scheduled only, async-first | Scheduled, respectful | Concierge, flexible |
+| Response time | 24 hours | 4 business hours (paid expedited) | 24 hours | 4 business hours |
+| Audit fee | Always charged | Always charged (2x) | Always charged | Always charged |
+
+**Core rule:** If a client will not accept itemised pricing, they do not become a client. Everything has a price — see DOC-OPS-014.
+
+### Related Documents
+
+- **DOC-OPS-013** `client-archetypes.md` — Full archetype definitions and identification matrix
+- **DOC-OPS-014** `pricing-clarity-framework.md` — Tiered pricing by archetype, everything has a price
+- **DOC-OPS-015** `client-firing-policy.md` — When and how to fire troublesome clients
+- **DOC-OPS-016** `lead-generation-pipeline.md` — Constant lead flow, calendar/booking system
+- **DOC-OPS-017** `client-tier-management.md` — Tier definitions, rewards for good clients
 
 ---
 
-## 4. Client Onboarding Playbook — Step-by-Step
+## 5. Service Level Framework — SLI, SLO, SLA
+
+Every promise Privex Labs makes to a client must be measurable, time-bound, and accountable.
+
+### Definitions
+
+| Term | What it is | Example | Penalty? |
+|---|---|---|---|
+| **SLI** — Service Level Indicator | A measurable number about the service | Uptime %, response time in minutes, defects per release | No |
+| **SLO** — Service Level Objective | The target you set for that number | Uptime ≥ 99.5%, acknowledge tickets within 4 business hours | No |
+| **SLA** — Service Level Agreement | A target with a penalty attached — a promise to the client | Uptime ≥ 99.5% or 5% service credit | Yes |
+
+**Golden rule:** A target without a penalty is an **SLO** (internal goal). A target with a penalty is an **SLA** (client promise). Never call an SLO an SLA.
+
+### Response vs Resolution
+
+| Metric | Definition | SLA target | Penalty |
+|---|---|---|---|
+| Response time | Time from ticket open to first human acknowledgment | ≤ 4 business hours | 10% monthly fee |
+| Resolution time | Time from ticket open to full fix | P1: 4 hrs, P2: 1 day, P3: 3 days, P4: 1 week | None (complexity-dependent) |
+
+Privex Labs commits to response times (SLAs). Resolution times are internal SLOs — we aim for them, but complexity varies.
+
+### Related Documents
+
+- **DOC-OPS-018** `sli-slo-sla-framework.md` — Full framework, three-layer model, escalation, penalty model
+- **DOC-OPS-019** `sla-matrix.md` — Metrics by project type and client tier, contract integration guide
+
+---
+
+## 5. Client Onboarding Playbook — Step-by-Step
 
 ### Scenario A: New Client, New Implementation (Greenfield)
 
@@ -157,7 +238,7 @@ privexlabs-business/
 
 **Docs to share with client:** Infrastructure audit report, access inventory, handover package, security scan results.
 
-**What Privex Labs does NOT do:** Register domain in Privex Labs' name, create hosting under Privex Labs' corporate account, hold plaintext credentials, assume code ownership without IP transfer, fix issues outside scope without change request.
+**What Privex Labs does NOT do:** Register domain in Privex Labs's name, create hosting under Privex Labs's corporate account, hold plaintext credentials, assume code ownership without IP transfer, fix issues outside scope without change request.
 
 ### Scenario C: Existing Client, Renewal / Expansion / Maintenance
 
@@ -200,7 +281,7 @@ privexlabs-business/
 
 ---
 
-## 5. How to Use the Platform (Client-Facing App)
+## 6. How to Use the Platform (Client-Facing App)
 
 The app at `app/app/` is the client-facing platform. Key pages:
 
@@ -225,7 +306,8 @@ The app at `app/app/` is the client-facing platform. Key pages:
 | Handover audience | `/ownership/handover-audience` | Handover docs per audience type | Yes |
 | Documentation standards | `/ownership/documentation-standards` | Naming convention, review cadence, retention | Yes |
 | Client lifecycle | `/ownership/client-lifecycle` | New/existing/returning client scenarios, fees, exit | Yes |
-| Team onboarding | `/ownership/team-onboarding` | Internal reference for new team members | No (internal) |
+| Client archetypes | `/ownership/client-archetypes` | Internal reference — client classification | No (internal) |
+| SLA framework | `/ownership/sla-framework` | Internal reference — service levels | No (internal) |
 
 **How to demo the platform to a client:**
 
@@ -237,7 +319,7 @@ The app at `app/app/` is the client-facing platform. Key pages:
 
 ---
 
-## 6. How to Share Docs and Apps with Clients
+## 7. How to Share Docs and Apps with Clients
 
 ### Sharing app pages
 
@@ -268,7 +350,7 @@ Docs in `docs/` are internal. Do **not** share raw markdown files with clients. 
 
 ---
 
-## 7. Decision Matrix — Which Doc to Use When
+## 8. Decision Matrix — Which Doc to Use When
 
 | Situation | Doc to use | Where | How to communicate |
 |---|---|---|---|
@@ -282,10 +364,13 @@ Docs in `docs/` are internal. Do **not** share raw markdown files with clients. 
 | Something breaks | Incident response (DOC-OPS-003) | `docs/operations/incident-response.md` | Internal — follow P1–P4 response |
 | New team member joins | This doc (DOC-OPS-012) | `docs/operations/team-onboarding.md` | Internal — read this first |
 | Document storage/naming | Documentation standards (DOC-OPS-010) | `docs/operations/documentation-standards.md` | Internal — follow naming convention |
+| Identify client archetype | Client archetypes (DOC-OPS-013) | `docs/operations/client-archetypes.md` | Internal — classify client at first contact |
+| Set service levels | SLA framework (DOC-OPS-018) | `docs/operations/sli-slo-sla-framework.md` | Internal — define measurable commitments |
+| Client firing needed | Client firing policy (DOC-OPS-015) | `docs/operations/client-firing-policy.md` | Internal — follow exit process |
 
 ---
 
-## 8. Communication Templates
+## 9. Communication Templates
 
 ### To a new client (after enquiry)
 
@@ -326,13 +411,16 @@ Docs in `docs/` are internal. Do **not** share raw markdown files with clients. 
 
 ---
 
-## 9. Your First Week Checklist
+## 10. Your First Week Checklist
 
 - [ ] Read this doc (DOC-OPS-012) — full read
 - [ ] Read client lifecycle (DOC-OPS-011) — understand all 4 scenarios
+- [ ] Read client archetypes (DOC-OPS-013) — understand all 4 client types
 - [ ] Read project delivery SOP (DOC-OPS-001) — understand stage gates
 - [ ] Read ownership model (DOC-OWN-001) — understand client ownership principle
 - [ ] Read documentation standards (DOC-OPS-010) — learn naming convention
+- [ ] Read pricing clarity framework (DOC-OPS-014) — understand itemised pricing
+- [ ] Read SLA framework (DOC-OPS-018) — understand SLI/SLO/SLA
 - [ ] Browse the app at localhost:3000 — walk through `/pricing`, `/services`, `/ownership/*`
 - [ ] Review `app/lib/services.ts` and `app/lib/pricing.ts` — understand data layer
 - [ ] Shadow a client onboarding call
@@ -340,12 +428,14 @@ Docs in `docs/` are internal. Do **not** share raw markdown files with clients. 
 
 ---
 
-## 10. Assumptions Requiring Validation
+## 11. Assumptions Requiring Validation
 
 - Notice period for exit (suggested 30 days) — confirm in contract
 - Deposit percentage — confirm with Finance
 - Warranty period length (suggested 90 days) — confirm with leadership
 - Credit toward implementation for returning clients — confirm per engagement
+- White Glove surcharge percentage — confirm with leadership
+- Elite/Signature Client premium multipliers — confirm with leadership
 
 ---
 

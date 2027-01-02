@@ -10,7 +10,7 @@
 
 ## 1. Purpose
 
-Step-by-step guide for onboarding a new client onto Privex Labs' platform. Covers all four client scenarios: new implementation, existing infrastructure, returning client renewal/expansion, and client exit.
+Step-by-step guide for onboarding a new client onto Privex Labs's platform. Covers all four client scenarios: new implementation, existing infrastructure, returning client renewal/expansion, and client exit.
 
 ---
 
@@ -31,6 +31,21 @@ Step-by-step guide for onboarding a new client onto Privex Labs' platform. Cover
 - [ ] Pricing engine access (`app/lib/pricing.ts`)
 - [ ] Service catalogue access (`app/lib/services.ts`)
 - [ ] Document storage location (per DOC-OPS-010 naming convention)
+- [ ] Client archetype identification checklist (see Section 2.2 below)
+
+### 2.2 Identify Client Archetype at First Contact
+
+Before proposing, identify which archetype the client belongs to. Listen to their first three questions:
+
+| First question focus | Archetype | Internal name | Engagement approach |
+|---|---|---|---|
+| "How much?" / "What's the cheapest?" | Price-motivated | Value Builder | Clear itemised pricing, visible upgrade path |
+| "Why is it so expensive?" | Challenging, demanding | White Glove | Premium pricing, rigid boundaries, paid revisions |
+| "How many pages/features?" / "I want this logo set" | Research-driven, specific | Elite | Market rate, senior team, strategic delivery |
+| "Can you customise this?" / Exclusivity | Emotional, status-driven | Signature Client | VIP treatment, concierge, white-glove |
+
+**Rule:** Every archetype gets itemised pricing. Everything has a price. Nothing is free.
+
 
 ---
 
@@ -168,6 +183,37 @@ Step-by-step guide for onboarding a new client onto Privex Labs' platform. Cover
 | Annual renewal | Year 1+ | Domain + SSL + software licences |
 | Usage-based | Monthly | AI tokens, automation runs, messages |
 
+## 6. Service Level Commitments (SLI/SLO/SLA)
+
+Every client engagement has measurable service levels. Before proposing, identify which SLAs apply to this client's project type and tier.
+
+### SLI vs SLO vs SLA
+
+| Term | What it is | Example | Client-facing? |
+|---|---|---|---|
+| **SLI** — Indicator | Measurable number | Uptime %, response time | No (internal) |
+| **SLO** — Objective | Internal target | Uptime ≥ 99.5%, response ≤ 4 hrs | No (internal) |
+| **SLA** — Agreement | Target + penalty = client promise | Uptime ≥ 99.5% or 5% credit | Yes (in contract) |
+
+**Rule:** Only what's in the signed contract as an SLA with a penalty is promised to the client. Internal SLOs are not shared as guarantees.
+
+### Common SLAs by Project Type
+
+| Project type | Typical SLA | Penalty if missed |
+|---|---|---|
+| Website (fixed price) | Milestone date | 5% of milestone fee |
+| Infrastructure Model B | Uptime ≥ 99.5%, response ≤ 4 hrs | 5% / 10% monthly fee |
+| AI solutions | API uptime ≥ 99% | 5% monthly fee |
+| Maintenance retainer | Response ≤ 4 business hrs | 10% monthly fee |
+| Education & training | None (best effort) | N/A |
+
+### Related Documents
+
+- **DOC-OPS-018** `sli-slo-sla-framework.md` — Full framework, three-layer model
+- **DOC-OPS-019** `sla-matrix.md` — Metrics by project type and client tier
+
+---
+
 ### What stays the same
 
 - Domain name remains client-owned
@@ -269,7 +315,7 @@ Share these URLs with clients during onboarding:
 | Sharing internal pricing assumptions marked "Assumption" with client | Creates false expectations | Only share confirmed pricing from proposal |
 | Holding plaintext client credentials | Security risk | Use password manager, never plaintext docs |
 | Starting change work without written approval | Scope creep, payment disputes | Follow DOC-OPS-008 change request workflow |
-| Registering domain in Privex Labs' name | Client loses ownership | Always register in client's name |
+| Registering domain in Privex Labs's name | Client loses ownership | Always register in client's name |
 | Skipping infrastructure audit on brownfield | Unknown risks, hidden costs | Always audit before adopting existing infra |
 | No handover package at exit | Client can't continue work | Always deliver per DOC-OPS-006 |
 
@@ -289,6 +335,13 @@ Share these URLs with clients during onboarding:
 | DOC-OWN-002 | `digital-asset-audit-framework.md` | Brownfield audits |
 | DOC-OWN-005 | `handover-audience-matrix.md` | Audience-specific handover |
 | DOC-OWN-006 | `infrastructure-access-framework.md` | Access tiers |
+| DOC-OPS-013 | `client-archetypes.md` | Client archetype classification |
+| DOC-OPS-014 | `pricing-clarity-framework.md` — Itemised pricing by archetype |
+| DOC-OPS-015 | `client-firing-policy.md` — When and how to fire troublesome clients |
+| DOC-OPS-016 | `lead-generation-pipeline.md` — Constant lead flow and pipeline |
+| DOC-OPS-017 | `client-tier-management.md` — Client tier definitions and rewards |
+| DOC-OPS-018 | `sli-slo-sla-framework.md` — SLI/SLO/SLA service level framework |
+| DOC-OPS-019 | `sla-matrix.md` — SLA metrics by project type and client tier |
 
 ---
 
