@@ -1,4 +1,4 @@
-# Client Tier Management — Hary
+# Client Tier Management — Privex Labs
 
 **Document ID:** DOC-OPS-017  
 **Version:** 1.0  
@@ -10,7 +10,7 @@
 
 ## 1. Purpose
 
-Not all clients deserve the same treatment. Hary rewards clients who are easy to work with and contains the cost of serving clients who are difficult. This document defines how each client archetype is treated throughout the engagement lifecycle — from first contact to exit.
+Not all clients deserve the same treatment. Privex Labs rewards clients who are easy to work with and contains the cost of serving clients who are difficult. This document defines how each client archetype is treated throughout the engagement lifecycle — from first contact to exit.
 
 **Core philosophy:** Treat them big, they feel big. Treat them special, they spend. But never work without payment, and never absorb unpaid labour.
 

@@ -1,4 +1,4 @@
-# Pricing Clarity Framework — Hary
+# Pricing Clarity Framework — Privex Labs
 
 **Document ID:** DOC-OPS-014  
 **Version:** 1.0  
@@ -10,7 +10,7 @@
 
 ## 1. Purpose
 
-Everything Hary does for a client has a price. Nothing is free. Nothing is absorbed. Nothing is "we'll bill you later." This document establishes the **pricing clarity framework** so that:
+Everything Privex Labs does for a client has a price. Nothing is free. Nothing is absorbed. Nothing is "we'll bill you later." This document establishes the pricing clarity framework so that:
 
 - Every client sees exactly what they are paying for before any work begins
 - No scope creeps without a priced change request

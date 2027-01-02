@@ -1,4 +1,4 @@
-# Lead Generation & Pipeline System — Hary
+# Lead Generation & Pipeline System — Privex Labs
 
 **Document ID:** DOC-OPS-016  
 **Version:** 1.0  
@@ -10,23 +10,23 @@
 
 ## 1. Purpose
 
-More leads make it easier to move on to the next client and not worry that if you lose one, how and where will you get another. This document establishes Hary's **constant lead generation system** so the pipeline never runs dry and the team can fire toxic clients without fear.
+More leads make it easier to move on to the next client and not worry that if you lose one, how and where will you get another. This document establishes Privex Labs's constant lead generation system so the pipeline never runs dry and the team can fire toxic clients without fear.
 
-The philosophy: an orange seed grows oranges. To attract high-ticket clients, Hary must first behave like a high-ticket business — clear pricing, professional boundaries, premium delivery, and confident selling.
+The philosophy: an orange seed grows oranges. To attract high-ticket clients, Privex Labs must first behave like a high-ticket business — clear pricing, professional boundaries, premium delivery, and confident selling.
 
 ---
 
 ## 2. The Apple Seed Principle
 
-| Principle | Application to Hary |
+| Principle | Application to Privex Labs |
 |---|---|
 | Everything reproduces after its own kind | Cheap services attract cheap clients. Premium services attract premium clients. |
-| You must become what you want to attract | To get high-ticket clients, Hary must act like a high-ticket business first. |
+| You must become what you want to attract | To get high-ticket clients, Privex Labs must act like a high-ticket business first. |
 | People are reluctant to pay | Clear, confident pricing removes hesitation. High-ticket buyers respect clear value. |
 | Treat them big, they feel big | Signature clients receive white-glove treatment from first contact. |
 | Psychology of payment | Clients who pay willingly respect clear boundaries. Clients who pay reluctantly resist everything. |
 
-**Application:** Hary's marketing, pricing, onboarding, and delivery must all signal premium quality — even for the Value Builder tier. This attracts clients who respect the process and pay without resistance.
+**Application:** Privex Labs's marketing, pricing, onboarding, and delivery must all signal premium quality — even for the Value Builder tier. This attracts clients who respect the process and pay without resistance.
 
 ---
 

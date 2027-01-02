@@ -59,9 +59,9 @@ SLAs are not one-size-fits-all. This matrix defines which SLIs become SLAs (with
 | Handover completeness | 100% | N/A | None | — |
 | Documentation accuracy | ≥ 95% | N/A | None | — |
 
-*Model A: Client owns infrastructure. Hary provides consulting/build. No uptime SLA — client manages ops.*
+*Model A: Client owns infrastructure. Privex Labs provides consulting/build. No uptime SLA — client manages ops.*
 
-### F. Infrastructure — Model B (Hary-managed)
+### F. Infrastructure — Model B (Privex Labs-managed)
 
 | SLI | SLO (internal) | SLA (client promise) | Penalty | Applies to |
 |-----|---------------|---------------------|---------|------------|
@@ -110,7 +110,7 @@ SLAs are not one-size-fits-all. This matrix defines which SLIs become SLAs (with
 | Response time | Time from ticket open to first human acknowledgment | ≤ 4 business hours | 10% monthly fee |
 | Resolution time | Time from ticket open to full fix | Depends on severity (P1: 4 hrs, P2: 1 day, P3: 3 days, P4: 1 week) | No penalty (complexity-dependent) |
 
-**Rule:** Hary commits to response times (SLAs). Resolution times are SLOs — we aim for them, but complexity varies. Clients pay for response, not guaranteed resolution of unknown complexity.
+**Rule:** Privex Labs commits to response times (SLAs). Resolution times are SLOs — we aim for them, but complexity varies. Clients pay for response, not guaranteed resolution of unknown complexity.
 
 ---
 

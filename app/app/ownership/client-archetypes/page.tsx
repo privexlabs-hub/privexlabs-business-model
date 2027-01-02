@@ -205,7 +205,7 @@ export default function ClientArchetypesPage() {
           },
           {
             "title": "Just Because They Pay Doesn't Mean We Accept",
-            "desc": "Just because a client is willing to pay doesn't mean Hary is willing to accept them. See DOC-OPS-015.",
+            "desc": "Just because a client is willing to pay doesn't mean Privex Labs is willing to accept them. See DOC-OPS-015.",
           },
           {
             title: "Treat Them Big, They Feel Big",

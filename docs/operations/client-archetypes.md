@@ -1,4 +1,4 @@
-# Client Archetype & Classification System — Hary
+# Client Archetype & Classification System — Privex Labs
 
 **Document ID:** DOC-OPS-013  
 **Version:** 1.0  
@@ -10,7 +10,7 @@
 
 ## 1. Purpose
 
-Not every client is the same. Every client engages Hary with different expectations, budgets, decision-making styles, and communication patterns. This document defines Hary's **client archetype classification system** so every team member can:
+Not every client is the same. Every client engages Privex Labs with different expectations, budgets, decision-making styles, and communication patterns. This document defines Privex Labs's client archetype classification system so every team member can:
 
 - Identify which archetype a client belongs to from first contact
 - Know which engagement model, pricing tier, and communication style to apply

@@ -1,4 +1,4 @@
-# Client Firing & Exit Policy — Hary
+# Client Firing & Exit Policy — Privex Labs
 
 **Document ID:** DOC-OPS-015  
 **Version:** 1.0  
@@ -10,7 +10,7 @@
 
 ## 1. Purpose
 
-Just because a client is willing to pay does not mean Hary is willing to accept them. This document defines when and how Hary fires a client, exits a troublesome engagement, and protects team mental bandwidth. The goal is to remove toxic clients quickly, professionally, and with a proper exit strategy — while rewarding clients who are easy to work with.
+Just because a client is willing to pay does not mean Privex Labs is willing to accept them. This document defines when and how Privex Labs fires a client, exits a troublesome engagement, and protects team mental bandwidth. The goal is to remove toxic clients quickly, professionally, and with a proper exit strategy — while rewarding clients who are easy to work with.
 
 ---
 
@@ -50,7 +50,7 @@ For non-toxic but problematic clients (White Glove behavior without code of cond
 
 Send formal termination notice:
 
-> "Hary is terminating the engagement effective [date]. Per our contract, [notice period] applies. Final invoice will be issued for work completed. Handover package will be delivered within 14 days of final payment."
+> "Privex Labs is terminating the engagement effective [date]. Per our contract, [notice period] applies. Final invoice will be issued for work completed. Handover package will be delivered within 14 days of final payment."
 
 ### Step 4: Final Settlement
 
@@ -64,7 +64,7 @@ Send formal termination notice:
 | Infrastructure transfer | DevOps | Within 14 days |
 | Access revoked | Client / DevOps | Within 7 days |
 | Account closure | Finance | After final payment |
-| Post-exit support | Hary | 0 days (fired clients get no support window) |
+| Post-exit support | Privex Labs | 0 days (fired clients get no support window) |
 
 ### Step 5: Team Debrief
 
@@ -107,7 +107,7 @@ Clients who are easy to work with receive benefits:
 
 ## 6. Lead Generation & Pipeline Protection
 
-Firing a client is easier when you have a pipeline. Hary maintains constant lead flow:
+Firing a client is easier when you have a pipeline. Privex Labs maintains constant lead flow:
 
 | Source | Method | Owner | Frequency |
 |---|---|---|---|
@@ -170,11 +170,11 @@ Every client engagement has a pipeline record that any team member can pick up:
 
 ### Termination notice (code of conduct violation)
 
-> "Dear [Client Name], Hary is terminating our engagement effective immediately due to [specific reason]. Per our contract, all work stops. Final invoice for completed work will be issued. Upon payment, your handover package will be delivered within 14 days. We will not be able to continue working together."
+> "Dear [Client Name], Privex Labs is terminating our engagement effective immediately due to [specific reason]. Per our contract, all work stops. Final invoice for completed work will be issued. Upon payment, your handover package will be delivered within 14 days. We will not be able to continue working together."
 
 ### Termination notice (chronic non-payment)
 
-> "Dear [Client Name], your invoices have been unpaid for [X] days despite reminders. Per our contract, Hary is suspending all work and terminating the engagement. Final invoice will include all outstanding amounts. Upon full payment, your handover package will be delivered within 14 days."
+> "Dear [Client Name], your invoices have been unpaid for [X] days despite reminders. Per our contract, Privex Labs is suspending all work and terminating the engagement. Final invoice will include all outstanding amounts. Upon full payment, your handover package will be delivered within 14 days."
 
 ### Upgrade invitation (Value Builder)
 

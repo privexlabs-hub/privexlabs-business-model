@@ -1,4 +1,4 @@
-# Service Level Framework — SLI, SLO, SLA — Hary
+# Service Level Framework — SLI, SLO, SLA — Privex Labs
 
 **Document ID:** DOC-OPS-018  
 **Version:** 1.0  
@@ -10,7 +10,7 @@
 
 ## 1. Purpose
 
-Every promise Hary makes to a client must be measurable, time-bound, and accountable. This document establishes Hary's **Service Level Framework** — SLI, SLO, SLA — so that:
+Every promise Privex Labs makes to a client must be measurable, time-bound, and accountable. This document establishes Privex Labs's **Service Level Framework** — SLI, SLO, SLA — so that:
 
 - Every client knows exactly what they are promised, how it is measured, and what happens if it is missed
 - Every internal team member knows what metric they own, what target they must hit, and what to do when they miss
@@ -145,7 +145,7 @@ Clients never see internal SLOs as promises. They see only SLAs in their contrac
 | Monthly service report | Uptime %, response times, incidents | SLI (measured) |
 | Handover package | Final metrics, defect log | SLI (historical) |
 
-**Client communication rule:** If it's not in the signed contract as an SLA with a penalty, Hary does not promise it to the client. Internal SLOs are not shared as guarantees.
+**Client communication rule:** If it's not in the signed contract as an SLA with a penalty, Privex Labs does not promise it to the client. Internal SLOs are not shared as guarantees.
 
 ---
 
@@ -166,7 +166,7 @@ Clients never see internal SLOs as promises. They see only SLAs in their contrac
 
 | Exclusion | Reason |
 |-----------|--------|
-| Third-party outages (AWS, Vercel, GitHub, Paystack) | Outside Hary control |
+| Third-party outages (AWS, Vercel, GitHub, Paystack) | Outside Privex Labs control |
 | Client-caused failures | Client responsibility |
 | Unapproved changes | Scope change, not SLA breach |
 | Unpaid subscriptions | Service suspended |
